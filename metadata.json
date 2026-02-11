@@ -1,0 +1,8 @@
+{
+  "name": "Entre-Loços",
+  "description": "Um marketplace comunitário para encontrar profissionais de confiança no seu condomínio.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
